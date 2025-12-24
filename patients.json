@@ -1,0 +1,56 @@
+{ "1": 
+  {
+    "name": "Ramesh Kumar",
+    "city": "Chennai",
+    "age": 45,
+    "gender": "Male",
+    "height": 170,
+    "weight": 78,
+    "BMI": 27.0,
+    "verdict": "Overweight"
+  },
+  "2":
+  {
+    "name": "Anita Sharma",
+    "city": "Bangalore",
+    "age": 32,
+    "gender": "Female",
+    "height": 160,
+    "weight": 55,
+    "BMI": 21.5,
+    "verdict": "Normal"
+  },
+  "3":
+  {
+    "name": "Suresh Reddy",
+    "city": "Hyderabad",
+    "age": 50,
+    "gender": "Male",
+    "height": 168,
+    "weight": 90,
+    "BMI": 31.9,
+    "verdict": "Obese"
+  },
+  "4":
+  {
+    "name": "Pooja Mehta",
+    "city": "Mumbai",
+    "age": 28,
+    "gender": "Female",
+    "height": 165,
+    "weight": 48,
+    "BMI": 17.6,
+    "verdict": "Underweight"
+  },
+  "5":
+  {
+    "name": "Arjun Singh",
+    "city": "Delhi",
+    "age": 38,
+    "gender": "Male",
+    "height": 175,
+    "weight": 70,
+    "BMI": 22.9,
+    "verdict": "Normal"
+  }
+}
