@@ -6,7 +6,7 @@
     "gender": "Male",
     "height": 170,
     "weight": 78,
-    "BMI": 27.0,
+    "bmi": 27.0,
     "verdict": "Overweight"
   },
   "2":
@@ -17,7 +17,7 @@
     "gender": "Female",
     "height": 160,
     "weight": 55,
-    "BMI": 21.5,
+    "bmi": 21.5,
     "verdict": "Normal"
   },
   "3":
@@ -28,7 +28,7 @@
     "gender": "Male",
     "height": 168,
     "weight": 90,
-    "BMI": 31.9,
+    "bmi": 31.9,
     "verdict": "Obese"
   },
   "4":
@@ -39,7 +39,7 @@
     "gender": "Female",
     "height": 165,
     "weight": 48,
-    "BMI": 17.6,
+    "bmi": 17.6,
     "verdict": "Underweight"
   },
   "5":
@@ -50,7 +50,7 @@
     "gender": "Male",
     "height": 175,
     "weight": 70,
-    "BMI": 22.9,
+    "bmi": 22.9,
     "verdict": "Normal"
   }
 }
